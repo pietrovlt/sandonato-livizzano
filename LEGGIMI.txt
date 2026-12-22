@@ -1,0 +1,42 @@
+SITO PARROCCHIA SAN DONATO A LIVIZZANO E SANTA MARIA A PULICA — v2
+
+Deploy: trascina l'intera cartella su Netlify (deploy manuale).
+Modulo contatti: Netlify > Forms > abilita "Form detection" e ripubblica.
+
+BACHECA: gli avvisi stanno in assets/js/bacheca-data.js (le locandine vanno in assets/bacheca/).
+Mandami testo + immagine e la aggiorno io.
+
+DA COMPLETARE
+- (fatto) IBAN
+- Descrizioni delle Opere (Caritas, Congo, elettronica, gorilla, medicinali) da far confermare
+- Foto nuove in alta risoluzione (stesso nome file in assets/img/)
+
+AGGIUNTE v3 — contenuti ripresi dal vecchio sito (sandonatoalivizzanoesantamariaapulica.it)
+Solo inserimenti: design, menu e testi esistenti non sono stati toccati.
+- orari.html: nota sulle regole per i pellegrini, sintesi della lettera di don Cristian,
+  1° venerdì (Sacro Cuore) e 1° sabato (Messa per il Roseto) negli appuntamenti fissi.
+- contatti.html: orari di segreteria, archivio parrocchiale, email dell'Oratorio ANSPI,
+  funzionamento della navetta a chiamata (#navetta).
+- storia.html: altre notizie su chiesa, Pulica, don Mario, don Francesco Bazzoffi, Campanile;
+  nuove sezioni "I luoghi di San Donato" (#luoghi) e "Il Cardinale Ernest Simoni" (#simoni).
+- comunita.html: gruppi 07-12, radici dei Cavalieri e del Gruppo di Padre Pio (#radici),
+  le 7 intenzioni del Roseto che mancavano, numeri e riconoscimenti del Roseto,
+  iscrizione al Roseto con scelta del Mistero (#iscrizione-roseto), abbonamento e archivio
+  PDF de La Voce (#abbonamento), libri (#libri), catechesi (#catechesi), documenti (#documenti).
+
+MODULI: ora i moduli Netlify sono tre: "contatti", "roseto", "abbonamento".
+Dopo il deploy controlla in Netlify > Forms che compaiano tutti e tre.
+
+PDF: i documenti e i numeri de La Voce puntano ancora ai file del vecchio sito
+(http://www.sandonatoalivizzanoesantamariaapulica.it/...). Prima di spegnere il vecchio sito
+vanno copiati in assets/doc/ e i link aggiornati, altrimenti smettono di funzionare.
+
+DA FAR CONFERMARE ALLA PARROCCHIA (dati del vecchio sito non recenti)
+- Orari di segreteria, archivio parrocchiale ed email dell'oratorio (fonte: 2019)
+- Navetta a chiamata: numero 338 178 2381, giorni e orari (fonte: dicembre 2018)
+- Abbonamento a La Voce con offerta libera (fonte: 2020; nel 2018 erano 20/25 euro su c/c postale 19028505)
+- Consultorio familiare e Osservatorio astronomico: se sono ancora attivi
+- Numeri del Roseto (51.436 iscritti al 31 dicembre 2020): se esiste un dato più recente
+- IBAN: il vecchio sito (gennaio 2022) riportava IT74G0842537981000010376747, diverso da quello ora pubblicato
+- Esorcista: nel vecchio sito don Alfieri ha tel. 0571 722220 (qui 0571 72220) e padre Laini si chiama Alessandro (qui Alessio)
+- Confessioni della domenica pomeriggio "se presente il confessore" (17.00-18.30 nel 2025): non inserite
