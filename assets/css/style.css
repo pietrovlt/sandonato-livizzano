@@ -412,6 +412,7 @@ footer p{color:rgba(255,255,255,.6);font-size:.93rem}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}.reveal-img img{clip-path:none;transform:none}
+  .veil{display:none}.hero [data-in]{opacity:1;transform:none}
 }
 
 /* ---------- Opere ---------- */
