@@ -15,7 +15,7 @@ AGGIUNTE v3 — contenuti ripresi dal vecchio sito (sandonatoalivizzanoesantamar
 Solo inserimenti: design, menu e testi esistenti non sono stati toccati.
 - orari.html: nota sulle regole per i pellegrini, sintesi della lettera di don Cristian,
   1° venerdì (Sacro Cuore) e 1° sabato (Messa per il Roseto) negli appuntamenti fissi.
-- contatti.html: orari di segreteria, archivio parrocchiale, email dell'Oratorio ANSPI,
+- contatti.html: orari di segreteria, archivio parrocchiale, email dell'Oratorio,
   funzionamento della navetta a chiamata (#navetta).
 - storia.html: altre notizie su chiesa, Pulica, don Mario, don Francesco Bazzoffi, Campanile;
   nuove sezioni "I luoghi di San Donato" (#luoghi) e "Il Cardinale Ernest Simoni" (#simoni).
