@@ -7,6 +7,14 @@
    ========================================================= */
 window.BACHECA = [
   {
+    data: "2026-12-27",
+    categoria: "Eventi",
+    titolo: "Giubileo della parrocchia: 6 – 14 febbraio 2027",
+    testo: "A conclusione del cinquantesimo anniversario dei Cavalieri di Maria, dal 6 al 14 febbraio 2027 a San Donato sarà possibile ricevere l'indulgenza plenaria. Le comunità in visita possono prenotare la Santa Messa.",
+    quando: "6 – 14 febbraio 2027",
+    link: "giubileo.html", linkTesto: "Scopri il Giubileo"
+  },
+  {
     data: "2026-11-30",
     categoria: "Avvisi",
     titolo: "Nuovi orari: confessioni e adorazione",
@@ -32,7 +40,7 @@ window.BACHECA = [
     categoria: "Notizie",
     titolo: "Le opere di San Donato: raccolta medicinali ed elettronica",
     testo: "Continuano le raccolte a sostegno delle opere della parrocchia: farmaci non scaduti e dispositivi elettronici usati. Per informazioni rivolgiti in segreteria o ai volontari.",
-    link: "comunita.html#opere", linkTesto: "Scopri le opere"
+    link: "opere.html", linkTesto: "Scopri le opere"
   },
   {
     data: "2026-11-27",

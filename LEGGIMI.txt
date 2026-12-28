@@ -1,7 +1,7 @@
-SITO PARROCCHIA SAN DONATO A LIVIZZANO E SANTA MARIA A PULICA — v2
+SITO PARROCCHIA SAN DONATO A LIVIZZANO E SANTA MARIA A PULICA — v4
 
-Deploy: trascina l'intera cartella su Netlify (deploy manuale).
-Modulo contatti: Netlify > Forms > abilita "Form detection" e ripubblica.
+Online su GitHub Pages (vedi AGGIORNAMENTO v4 più sotto). In alternativa: trascina l'intera cartella su Netlify
+(deploy manuale) e in Netlify > Forms abilita "Form detection".
 
 BACHECA: gli avvisi stanno in assets/js/bacheca-data.js (le locandine vanno in assets/bacheca/).
 Mandami testo + immagine e la aggiorno io.
@@ -31,12 +31,61 @@ PDF: i documenti e i numeri de La Voce puntano ancora ai file del vecchio sito
 (http://www.sandonatoalivizzanoesantamariaapulica.it/...). Prima di spegnere il vecchio sito
 vanno copiati in assets/doc/ e i link aggiornati, altrimenti smettono di funzionare.
 
-DA FAR CONFERMARE ALLA PARROCCHIA (dati del vecchio sito non recenti)
-- Orari di segreteria, archivio parrocchiale ed email dell'oratorio (fonte: 2019)
-- Navetta a chiamata: numero 338 178 2381, giorni e orari (fonte: dicembre 2018)
-- Abbonamento a La Voce con offerta libera (fonte: 2020; nel 2018 erano 20/25 euro su c/c postale 19028505)
+AGGIORNAMENTO v4 — 28 dicembre 2026
+Il sito ora è pubblicato su GitHub Pages: https://pietrovlt.github.io/sandonato-livizzano/
+(repository pietrovlt/sandonato-livizzano; ogni modifica caricata sul ramo main va online da sola).
+
+- LOGO: in alto a sinistra e nel piè di pagina c'è il disegno della chiesa di San Donato,
+  ripreso dalla carta intestata e ridisegnato in vettoriale (assets/img/logo-san-donato.svg).
+  La favicon della scheda del browser è rimasta quella di prima.
+- MENU: tre voci hanno ora un sottomenu.
+  Orari & Messe > Appuntamenti fissi
+  La nostra storia > Il Cardinale Simoni
+  Vita parrocchiale > Giubileo 2027, Opere di San Donato, Iscrizioni, Donazioni e offerte
+  Sotto i 1100 px di larghezza il menu diventa quello a tutto schermo, con le sottovoci in elenco.
+- PAGINE NUOVE
+  appuntamenti.html  Appuntamenti fissi del mese, con la prossima data calcolata in automatico
+                     (c'è anche la memoria di don Mario, ogni 27 del mese). In orari.html resta un richiamo.
+  iscrizioni.html    Giornalino (quote 22 / 30 / 50 euro e c/c postale), Gruppo di Preghiera di Padre Pio,
+                     Roseto Perpetuo di Maria, volontariato. I moduli del Roseto e dell'abbonamento
+                     sono stati spostati qui da comunita.html.
+  opere.html         Medicinali, elettronica, bonobo, San Donato per il Congo, Caritas, Messe congolesi.
+  giubileo.html      Giubileo 6-14 febbraio 2027 (dalla lettera del parroco del 27 dicembre 2026)
+                     e storia dei Cavalieri di Maria (dalla "Sintesi della storia dei Cavalieri di Maria").
+  simoni.html        Sezione sul Cardinale Simoni: per ora vuota. Testo e video che erano in storia.html
+                     sono stati tolti dal sito (restano nella cronologia del repository, versione del 23 dicembre).
+  donazioni.html     Offerte alla parrocchia, abbonamenti, Caritas.
+- ORARI: confessioni della domenica anche alle 17.00, se è presente il confessore.
+- NAVETTA: tolto ogni riferimento (home, contatti, "come arrivare").
+- BACHECA: aggiunto in cima l'avviso del Giubileo.
+
+CONTENUTI IN ARRIVO (nel sito sono segnati con l'etichetta "in arrivo")
+- Giubileo: locandina con gli orari e modulo di richiesta di partecipazione
+- Iscrizioni: moduli del Gruppo di Preghiera di Padre Pio, del Roseto e del volontariato
+- Opere: testi di tutte le opere (bonobo e Messe congolesi sono solo un titolo)
+- Donazioni e offerte: testi della vecchia sezione
+- Cardinale Simoni: tutta la sezione
+
+MODULI: COME FUNZIONANO ADESSO
+Su GitHub Pages non esiste un servizio che riceva i moduli. Per questo i tre moduli
+(contatti, Roseto, abbonamento) preparano un'email già compilata per
+sandonatosegreteria@gmail.com e la aprono nell'app di posta di chi scrive, che deve solo premere Invia.
+Se il sito viene pubblicato su Netlify, i moduli tornano a funzionare con Netlify Forms senza toccare nulla
+(il codice è in assets/js/extra.js). L'informativa privacy parla ancora solo del modulo di contatto:
+va aggiornata dalla parrocchia quando i moduli di iscrizione saranno definitivi.
+
+DA FAR CONFERMARE ALLA PARROCCHIA
+- IBAN per le offerte: ora il sito riporta IT74G0842537981000010376747, quello stampato sul retro del
+  giornalino (e sul vecchio sito). Prima il sito riportava IT90I0842537981000010444115, intestato a
+  "Parrocchia di San Donato a Livizzano, Montespertoli (FI)". Serve conferma di IBAN e intestazione.
+- Abbonamento ordinario: 22 euro come stampato sul giornalino (a voce era stato detto 20).
+- Memoria di don Mario del 27: manca l'orario.
+- Opere: "bonobo" e "Messe congolesi" hanno solo il titolo, in attesa dei testi.
+- Esorcista: il giornalino riporta "Padre Alessandro Laini" (il sito "Padre Alessio Laini") e quattro
+  sacerdoti per il previo ascolto; il sito ne elenca cinque (c'è anche Padre Livio Brocco).
+- Apertura della chiesa: sul giornalino lun-ven 8.00-19.00, sabato 17.30-19.00,
+  domenica 7.30-12.30 e 17.30-19.00; il sito riporta orari diversi (orari.html).
+- Numeri: sul giornalino 51.539 iscritti al Roseto e 2.002 al Gruppo di Padre Pio;
+  il sito riporta ancora 51.436 (31 dicembre 2020) e 1.945 (1° dicembre 2016).
+- Orari di segreteria, archivio parrocchiale ed email dell'oratorio (fonte: vecchio sito, 2019)
 - Consultorio familiare e Osservatorio astronomico: se sono ancora attivi
-- Numeri del Roseto (51.436 iscritti al 31 dicembre 2020): se esiste un dato più recente
-- IBAN: il vecchio sito (gennaio 2022) riportava IT74G0842537981000010376747, diverso da quello ora pubblicato
-- Esorcista: nel vecchio sito don Alfieri ha tel. 0571 722220 (qui 0571 72220) e padre Laini si chiama Alessandro (qui Alessio)
-- Confessioni della domenica pomeriggio "se presente il confessore" (17.00-18.30 nel 2025): non inserite

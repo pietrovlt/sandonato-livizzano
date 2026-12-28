@@ -540,3 +540,146 @@ body.menu-open .site-header,body.menu-open .site-header.scrolled,body.menu-open 
 .eso-list .tels a:hover{color:var(--gold)}
 @media (max-width:860px){.jgi,.eso{grid-template-columns:1fr}.jgi{padding:28px 22px}}
 @media (max-width:420px){.jgi-lists{grid-template-columns:1fr}}
+/* ==========================================================
+   Aggiornamento dicembre 2026
+   Logo dalla carta intestata · sottomenu · nuove sezioni
+   ========================================================== */
+
+/* ---------- Logo: il disegno della chiesa di San Donato ---------- */
+img.brand-mark{width:auto;height:54px;aspect-ratio:598/324;filter:brightness(0) invert(1);transition:filter .4s,height .5s var(--ease)}
+.site-header.scrolled img.brand-mark,.site-header.solid img.brand-mark{filter:none;height:48px}
+body.menu-open .site-header img.brand-mark{filter:brightness(0) invert(1)}
+
+/* ---------- Sottomenu ---------- */
+.menu li{position:relative}
+.has-sub>a{padding-right:31px}
+.has-sub>a::after{content:"";position:absolute;right:15px;top:50%;width:6px;height:6px;margin-top:-5px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);opacity:.75;transition:transform .35s var(--ease),margin .35s var(--ease)}
+.has-sub:hover>a::after,.has-sub:focus-within>a::after,.has-sub.open>a::after{transform:rotate(225deg);margin-top:-1px}
+.has-sub::before{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
+.sub{list-style:none;position:absolute;left:0;top:calc(100% + 10px);min-width:232px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s;z-index:5}
+.has-sub:hover>.sub,.has-sub:focus-within>.sub,.has-sub.open>.sub{opacity:1;visibility:visible;transform:none}
+.menu .sub a,.site-header .menu .sub a{color:var(--blue);border-radius:12px;padding:10px 14px;white-space:nowrap;font-weight:600;background:transparent}
+.menu .sub a:hover,.menu .sub a.active,.site-header .menu .sub a:hover,.site-header .menu .sub a.active{background:var(--cream);color:var(--blue)}
+.menu .sub a.hl,.site-header .menu .sub a.hl{color:var(--gold)}
+
+/* barra un po' piu' compatta sugli schermi medi */
+@media (max-width:1280px){
+  .brand{gap:.65rem}
+  img.brand-mark{height:46px}
+  .site-header.scrolled img.brand-mark,.site-header.solid img.brand-mark{height:42px}
+  .brand-text strong{font-size:1.2rem}
+  .brand-text span{font-size:.6rem;letter-spacing:.18em}
+  .menu{gap:.1rem}
+  .menu a{padding:10px 10px;font-size:.84rem}
+  .has-sub>a{padding-right:24px}
+  .has-sub>a::after{right:10px}
+  .menu .cta{margin-left:.25rem;padding:10px 14px}
+}
+
+/* menu a tutto schermo (telefoni, tablet e schermi stretti) */
+@media (max-width:1100px){
+  .burger{display:block}
+  .brand-text strong{font-size:1.35rem}
+  .brand-text span{font-size:.66rem;letter-spacing:.2em}
+  .menu{position:fixed;inset:0;z-index:1;height:100vh;height:100dvh;background:var(--blue-deep);border-top:92px solid var(--blue-deep);flex-direction:column;align-items:center;justify-content:flex-start;gap:0;padding:6px 20px 44px;overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+  .menu>li{text-align:center;flex:none}
+  .menu>li:first-child{margin-top:auto}
+  .menu>li:last-child{margin-bottom:auto}
+  .menu a,.menu .cta{color:#fff!important;font-family:var(--serif);font-size:1.75rem;line-height:1.2;font-weight:500;background:none!important;padding:8px 16px;transform:translateY(20px);transition:all .5s var(--ease)}
+  .menu .cta{display:inline-block;font-family:var(--sans);font-size:1rem;line-height:1.4;font-weight:700;margin:1.3rem 0 0;background:var(--gold)!important;padding:14px 30px}
+  body.menu-open .menu{opacity:1;pointer-events:auto}
+  body.menu-open .menu a{transform:none}
+  body.menu-open .brand{color:#fff!important;z-index:2}
+  body.menu-open .burger{z-index:2;border-color:rgba(255,255,255,.4)}
+  body.menu-open .burger span{background:#fff!important}
+  body.menu-open{overflow:hidden}
+  body.menu-open .to-top{opacity:0;pointer-events:none}
+  .has-sub>a{padding-right:16px}
+  .has-sub>a::after,.has-sub::before{display:none}
+  .sub{position:static;display:flex;flex-direction:column;align-items:center;min-width:0;background:none;border:0;box-shadow:none;padding:0 0 .55rem;opacity:1;visibility:visible;transform:none}
+  .sub .sub-main{display:none}
+  .menu .sub a,.site-header .menu .sub a{font-family:var(--sans);font-size:.98rem;line-height:1.35;font-weight:500;padding:4px 12px;white-space:normal;opacity:.7}
+  .menu .sub a.hl,.site-header .menu .sub a.hl{color:var(--gold-light)!important;opacity:1;font-weight:700}
+}
+@media (max-width:600px){
+  img.brand-mark{height:42px}
+  .site-header.scrolled img.brand-mark,.site-header.solid img.brand-mark{height:40px}
+  .brand{gap:.6rem}
+}
+@media (max-width:400px){
+  .brand-text strong{font-size:1.14rem}
+  .brand-text span{font-size:.58rem;letter-spacing:.16em}
+}
+
+/* ---------- Segnaposto per i contenuti in arrivo ---------- */
+.soon{display:inline-flex;align-items:center;gap:.45rem;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--terra);background:rgba(180,98,58,.09);border:1px dashed rgba(180,98,58,.5);border-radius:99px;padding:4px 11px;white-space:nowrap}
+.soon::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.75}
+.band .soon,.vol-card .soon,.info-card .soon{color:var(--gold-light);background:rgba(217,182,111,.1);border-color:rgba(217,182,111,.5)}
+.todo-box{border:1.5px dashed rgba(31,53,87,.28);border-radius:24px;padding:clamp(28px,4vw,44px);background:rgba(255,255,255,.55);text-align:center}
+.todo-box h3{margin:.9rem 0 .5rem}
+.todo-box p{font-size:.95rem;max-width:46ch;margin:0 auto}
+.todo-box .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
+.band .todo-box{border-color:rgba(217,182,111,.4);background:rgba(255,255,255,.03)}
+
+/* ---------- Appuntamenti fissi ---------- */
+.next{display:inline-block;margin-top:.55rem;font-size:.76rem;font-weight:700;color:var(--blue);background:var(--cream);border-radius:99px;padding:3px 12px}
+.next:empty{display:none}
+.month-group{max-width:900px;margin:0 auto}
+.month-group+.month-group{margin-top:46px}
+.month-group>h3{margin-bottom:1rem;display:flex;align-items:center;gap:1rem}
+.month-group>h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.next-box{max-width:900px;margin:0 auto 46px;background:var(--blue);color:#fff;border-radius:22px;padding:26px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:var(--shadow)}
+.next-box small{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);font-weight:700;margin-bottom:.3rem}
+.next-box strong{font-family:var(--serif);font-size:1.7rem;font-weight:600;line-height:1.2;display:block}
+.next-box span{color:rgba(255,255,255,.78);font-size:.95rem}
+.rosary a span{display:inline-block}
+
+/* ---------- Quote di abbonamento ---------- */
+.quote-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:1.8rem 0}
+.tier{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center;transition:all .4s var(--ease)}
+.tier:hover{border-color:var(--gold);transform:translateY(-4px)}
+.tier small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.35rem}
+.tier b{font-family:var(--serif);font-size:2.2rem;font-weight:600;color:var(--blue);line-height:1}
+.info-card .quote-tiers{margin:1.4rem 0 1.2rem}
+.info-card .tier{background:rgba(255,255,255,.07);border-color:rgba(217,182,111,.3)}
+.info-card .tier small{color:var(--gold-light)}
+.info-card .tier b{color:#fff}
+
+/* ---------- Opere e pagine nuove ---------- */
+.opere.tre{grid-template-columns:repeat(3,1fr)}
+a.opera{display:block}
+.opera .go{display:inline-flex;align-items:center;gap:.4rem;margin-top:1rem;color:var(--gold-light);font-weight:700;font-size:.86rem}
+.opera .go svg{width:16px;transition:transform .4s}
+.opera:hover .go svg{transform:translateX(5px)}
+a.group{color:inherit}
+.card .soon{margin-top:1rem}
+.light-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(28px,4vw,44px)}
+.light-card h3{margin-bottom:.6rem}
+.light-card .iban-box{background:var(--ivory);border-color:rgba(184,137,59,.4)}
+.light-card .iban-box small{color:var(--muted)}
+.light-card .iban{color:var(--blue)}
+.contact-lines{display:grid;gap:14px;margin-top:1.6rem}
+.contact-line{display:flex;gap:16px;align-items:flex-start;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px 22px;background:rgba(255,255,255,.04)}
+.contact-line svg{width:24px;flex:none;color:var(--gold-light);margin-top:3px}
+.contact-line small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.contact-line a,.contact-line b{color:#fff;font-weight:700;font-size:1.08rem;word-break:break-word}
+.contact-line a:hover{color:var(--gold-light)}
+.contact-line span{display:block;font-size:.86rem;color:rgba(255,255,255,.7)}
+.conditions{list-style:none;counter-reset:c;display:grid;gap:12px;margin-top:1.4rem}
+.conditions li{counter-increment:c;display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--blue);font-weight:600}
+.conditions li::before{content:counter(c);flex:none;width:34px;height:34px;border-radius:50%;background:var(--cream);color:var(--gold);font:600 1.2rem var(--serif);display:grid;place-items:center}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:.8rem;letter-spacing:.04em;color:var(--muted);margin-top:.7rem}
+.form-done{margin-top:18px;background:var(--sky);border-radius:14px;padding:16px 20px;font-size:.9rem;color:var(--blue)}
+.form-done a{text-decoration:underline;font-weight:700}
+.form-done .copy-btn{display:block;margin-top:12px}
+
+@media (max-width:860px){
+  .opere.tre{grid-template-columns:1fr}
+  .quote-tiers{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .tier{padding:16px 8px}
+  .tier b{font-size:1.7rem}
+  .next-box{padding:22px 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .menu a,.sub{transition:none!important}
+}
