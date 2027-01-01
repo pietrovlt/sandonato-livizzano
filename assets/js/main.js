@@ -73,7 +73,24 @@
   const MONTHS = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
   const isFirstFriday = d => d.getDay()===5 && d.getDate() <= 7;
   const isLastFriday  = d => { if (d.getDay()!==5) return false; const n=new Date(d); n.setDate(d.getDate()+7); return n.getMonth()!==d.getMonth(); };
+  /* Orari speciali per date precise: hanno la precedenza sull'orario della settimana.
+     Giubileo della parrocchia, 6 – 14 febbraio 2027 (dal Calendario giubilare).
+     Le domeniche tengono anche le Messe dell'orario ordinario. Per togliere o cambiare
+     un giorno basta modificare la riga; passata la data non serve fare nulla. */
+  const SPECIALI = {
+    '2027-02-06': ['18:00'],
+    '2027-02-07': ['08:00','11:00','18:00'],
+    '2027-02-08': ['18:00'],
+    '2027-02-09': ['18:00'],
+    '2027-02-10': ['18:00'],
+    '2027-02-11': ['17:30'],
+    '2027-02-12': ['18:00'],
+    '2027-02-13': ['18:00'],
+    '2027-02-14': ['08:00','11:00','18:00']
+  };
+  const dayKey = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
   function massesFor(d){
+    const sp = SPECIALI[dayKey(d)]; if (sp) return sp;
     switch(d.getDay()){
       case 0: return ['08:00','11:00','18:00'];
       case 2: case 3: case 4: case 6: return ['18:00'];

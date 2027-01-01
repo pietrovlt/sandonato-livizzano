@@ -23,6 +23,9 @@
   document.addEventListener('click', e => { if (!e.target.closest('.has-sub')) closeAll(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape'){ closeAll(); if (document.activeElement && document.activeElement.closest('.has-sub')) document.activeElement.blur(); } });
 
+  /* ---------- Avvisi a scadenza: data-fino="2027-02-15" li toglie da quel giorno in poi ---------- */
+  $$('[data-fino]').forEach(el => { if (new Date() >= new Date(el.dataset.fino + 'T00:00:00')) el.remove(); });
+
   /* ---------- Appuntamenti fissi: la prossima data ----------
      data-ricorrenza="2-4"    = 2° giovedì del mese (0 domenica … 6 sabato)
      data-ricorrenza="last-5" = ultimo venerdì del mese
