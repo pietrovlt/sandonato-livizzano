@@ -60,7 +60,8 @@ Il sito ora è pubblicato su GitHub Pages: https://pietrovlt.github.io/sandonato
 - BACHECA: aggiunto in cima l'avviso del Giubileo.
 
 CONTENUTI IN ARRIVO (nel sito sono segnati con l'etichetta "in arrivo")
-- Giubileo: locandina con gli orari e modulo di richiesta di partecipazione
+- Giubileo: modulo di richiesta di partecipazione (la locandina è arrivata il 1° gennaio 2027:
+  è in giubileo.html#programma, con il programma giorno per giorno, e in bacheca)
 - Iscrizioni: moduli del Gruppo di Preghiera di Padre Pio, del Roseto e del volontariato
 - Opere: testi di tutte le opere (bonobo e Messe congolesi sono solo un titolo)
 - Donazioni e offerte: testi della vecchia sezione

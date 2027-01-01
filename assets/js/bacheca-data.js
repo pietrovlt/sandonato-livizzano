@@ -10,9 +10,10 @@ window.BACHECA = [
     data: "2026-12-27",
     categoria: "Eventi",
     titolo: "Giubileo della parrocchia: 6 – 14 febbraio 2027",
-    testo: "A conclusione del cinquantesimo anniversario dei Cavalieri di Maria, dal 6 al 14 febbraio 2027 a San Donato sarà possibile ricevere l'indulgenza plenaria. Le comunità in visita possono prenotare la Santa Messa.",
+    testo: "A conclusione del cinquantesimo anniversario dei Cavalieri di Maria, dal 6 al 14 febbraio 2027 a San Donato sarà possibile ricevere l'indulgenza plenaria. Sabato 6 alle 18.00 la Messa di apertura con l'Arcivescovo di Firenze e il Card. Ernest Simoni; domenica 14 alle 18.00 la Messa conclusiva con il Te Deum.",
     quando: "6 – 14 febbraio 2027",
-    link: "giubileo.html", linkTesto: "Scopri il Giubileo"
+    link: "giubileo.html#programma", linkTesto: "Il programma giorno per giorno",
+    immagine: "assets/bacheca/giubileo-2027-locandina.jpg"
   },
   {
     data: "2026-11-30",
